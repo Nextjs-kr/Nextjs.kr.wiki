@@ -51,6 +51,8 @@
 
 | 용어 | 번역 | 논의 |
 | :---: | :---: | :---: | 
+| directory | 디렉토리 |  | 
+| Good to know | 참고 |  |
 | tip | 팁 |  |
 | example | 예시 |  |
 | chapter | 장 |  |
