@@ -95,3 +95,4 @@
 | batch(ing) | 배치 |
 | Loading indicators | 로딩 인디케이터 |
 | memo, memoization, memoized | 메모 |
+| type checker | 타입체커 |
